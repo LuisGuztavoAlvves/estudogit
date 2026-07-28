@@ -1,0 +1,83 @@
+body {
+    background-image: url("images.jfif");
+    background-size: cover;
+}
+
+h1 {
+    font-family: 'Impact', 'Arial Black', sans-serif;
+    color: red;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 50px;
+    margin-bottom: 5px;
+}
+
+.logo-liga {
+    width: 200px;
+    height: auto;
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+p {
+    font-family: 'Lucida Sans', serif;
+    font-size: 18px;
+    color: #4a5568;
+    max-width: 800px;
+    margin-bottom: 30px;
+    font-weight: bold;  
+}
+
+h2 {
+    color: #0055b8;
+    font-size: 24px;
+    font-style: italic;
+    margin-top: 25px;
+    text-align: right;
+
+}
+h3 {
+    color: #1a1a1a;
+    text-decoration: underline;
+    letter-spacing: 15px;  
+
+   
+}
+h4 {
+    color: #007722;
+    font-size: 20px;
+    word-spacing: 18px;
+    text-transform: uppercase;
+    
+}
+h5 {
+    color: blue;
+    font-size: 22px;
+    text-transform: capitalize;
+    
+}
+
+h6 {
+    color: #8a7b2c;
+    font-size: 16px;
+    text-transform: lowercase;
+   
+}
+
+.heroi-ciborgue {
+    color: #7f8c8d;
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    font-style: italic;
+    margin-top: 25px;
+    margin-bottom: 5px;
+}
+
+h2 { font-size: 28px; }
+h3 { font-size: 24px; }
+h4 { font-size: 20px; }
+h5 { font-size: 18px; }
+h6 { font-size: 17px; }
+.heroi-ciborgue { font-size: 17px;}
